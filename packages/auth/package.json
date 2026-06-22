@@ -1,0 +1,14 @@
+{
+  "name": "@acme/auth",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": "./src/token.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30"
+  }
+}

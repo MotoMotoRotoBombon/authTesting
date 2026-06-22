@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DocuShelf</title>
+  </head>
+  <body>
+    <main>
+      <h1>DocuShelf</h1>
+      <form id="search-form">
+        <label for="search">Search documents</label>
+        <input id="search" name="q" />
+        <button type="submit">Search</button>
+      </form>
+      <p id="status" aria-live="polite"></p>
+      <ul id="documents"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
